@@ -1,0 +1,9 @@
+2025-10-20
+
+1주차 [WEB1 - HTML & Internet (14/28)]
+HTML
+ - Tag 
+   - <strong>,<u>,<h1~6>,<br>,<p>,<img src="">,<img width=""> - 10/20
+   - <li>,<ul>,<ol>,<html>,<head>,<meta>,<body>,<!doctype html>,<a>(link) (href, target, title 속성) - 10/21
+ - WEB to WEB 연결하기
+  
